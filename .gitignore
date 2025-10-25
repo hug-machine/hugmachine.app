@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+/dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# Environment variables (do not commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Vercel local project config
+/.vercel
+
+# System & editor files
+.DS_Store
+Thumbs.db
+
+# Coverage & artifacts
+coverage/
+
+# Supabase local dev directory
+/.supabase
